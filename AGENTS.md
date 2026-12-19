@@ -4,10 +4,10 @@ Keep shared skills simple, precise, and effective. Minimize the context needed t
 
 ## Organization
 
-- Store skills in `skills/<category>/<skill-name>/SKILL.md`. Use `generic` for cross-stack workflows and technology names such as `npm` for specific ones.
+- Store infrastructure skills in `skills/infra/<skill-name>/SKILL.md` and development workflows in `skills/workflows/<skill-name>/SKILL.md`.
 - Keep names unique across categories. Match the folder name to the frontmatter `name`, using kebab-case.
 - Keep each workflow usable on its own. A mode can route to installed skills by name and fall back to repository guidance.
-- Keep supporting files inside that skill. Use `references/` for detail read only under a named condition and `assets/` for files copied or adapted into a deliverable.
+- Keep supporting files inside that skill. Use `playbooks/` for conditional procedures, `references/` for guidance read under a named condition, and `assets/` for files copied or adapted into a deliverable.
 - Add a `scripts/` helper when deterministic execution saves repeated work or improves reliability. Prefer existing tools. Document invocation, dependencies, and side effects.
 
 ## Writing

@@ -8,6 +8,7 @@ description: "Choose an architecture or resolve concrete design friction such as
 ## Choose the design
 
 - Trace the affected flow, owners, dependencies, and tests. Read applicable architecture decisions. Ground the design in observed friction or a known requirement.
+- For changes to infrastructure ownership, state, or deployment boundaries, use the [IaC design reference](references/iac.md).
 - Identify who owns each invariant or state transition, what crosses each boundary, and which direction dependencies should flow. Compare the current design with the smallest structural change that addresses the problem. Explain the determining trade-off in terms of callers, testability, and migration cost.
 - If a design choice hinges on an observable fact, use a small, disposable prototype in isolation to test that fact before committing to a design.
 

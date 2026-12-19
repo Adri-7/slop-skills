@@ -81,7 +81,7 @@ def main():
                 errors.append(f"{document.relative_to(ROOT)}: broken link to {target}")
 
     catalog_path = skills_dir / "README.md"
-    mode_path = skills_dir / "generic/azaaroth-mode/SKILL.md"
+    mode_path = skills_dir / "workflows/azaaroth-mode/SKILL.md"
     for required in (catalog_path, mode_path):
         if required not in docs:
             errors.append(f"{required.relative_to(ROOT)}: required file missing")

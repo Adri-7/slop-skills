@@ -10,22 +10,23 @@ Install with the [skills CLI](https://github.com/vercel-labs/skills) (requires N
 npx skills add Adri-7/slop-skills
 ```
 
-To install only the generic skills, target the `skills/generic/` directory.
+The [skill catalog](skills/README.md) lists [development workflows](skills/workflows/) and [infrastructure skills](skills/infra/). To install one category, target its directory.
 
 ```sh
-npx skills add https://github.com/Adri-7/slop-skills/tree/main/skills/generic --skill '*'
+npx skills add https://github.com/Adri-7/slop-skills/tree/main/skills/workflows --skill '*'
+npx skills add https://github.com/Adri-7/slop-skills/tree/main/skills/infra --skill '*'
 ```
 
 Add `-g` for a global installation and `--agent codex` to target Codex. Update installed skills with `npx skills update`, or use `npx skills update -g` for global skills.
 
-1. In Codex, use [`$setup-project`](skills/generic/setup-project/SKILL.md) to adopt the framework in a repository. It builds on the project's existing instructions, commands, and checks and adds an `AGENTS.md` rule to use `azaaroth-mode` when available.
-2. Start an engineering task in the configured project, or invoke [`$azaaroth-mode`](skills/generic/azaaroth-mode/SKILL.md) explicitly. It picks a workflow from the installed skills and reads the relevant project guidance. You can also invoke any skill directly from the [catalog](skills/README.md).
+1. In Codex, use [`$setup-project`](skills/workflows/setup-project/SKILL.md) to adopt the framework in a repository. It builds on the project's existing instructions, commands, and checks and adds an `AGENTS.md` rule to use `azaaroth-mode` when available.
+2. Start an engineering task in the configured project, or invoke [`$azaaroth-mode`](skills/workflows/azaaroth-mode/SKILL.md) explicitly. It picks a workflow from the installed skills and reads the relevant project guidance. You can also invoke any skill directly from the [catalog](skills/README.md).
 
 ## Shared workflows and local rules
 
 - **slop-skills** provides reusable workflows for planning, development, review, and validation.
 - **Each repository** keeps a short `AGENTS.md` that points to its architecture and validation guidance. Local references cover commands, prerequisites, and execution restrictions. Give each rule one maintained source.
-- **Tests, scripts, and CI** enforce rules that can be checked reliably. [Project verification](skills/generic/project-verification/SKILL.md) helps add and maintain those checks. [Validate work](skills/generic/validate-work/SKILL.md) runs applicable checks and reports any gaps.
+- **Tests, scripts, and CI** enforce rules that can be checked reliably. [Project verification](skills/workflows/project-verification/SKILL.md) helps add and maintain those checks. [Validate work](skills/workflows/validate-work/SKILL.md) runs applicable checks and reports any gaps.
 
 ## Recommended external skills
 

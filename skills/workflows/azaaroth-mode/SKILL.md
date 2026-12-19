@@ -21,6 +21,11 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 | Add or maintain project verification rules, tools, or instructions | `project-verification` |
 | Validate a change or existing diff | `validate-work` |
 | Review a diff or PR | `review-code` |
+| Prepare a branch, commit, or PR | `git` |
+| Validate Terraform changes or review a saved plan | `terraform-validation` |
+| Validate Ansible playbooks, roles, or host bootstrap | `ansible-validation` |
+| Review the Helm release a project will deploy | `helm-release-review` |
+| Run or triage a Checkov policy scan | `checkov-review` |
 | Learn from recent project chats | `improve-workflow` |
 | Maintain agent instructions, human-facing docs, task files, or decision records | `project-guidance`, `project-docs`, `project-todo`, or `project-adr` |
 | Audit, review, or update npm dependencies | `dependency-maintenance` |
