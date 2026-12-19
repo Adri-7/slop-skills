@@ -7,6 +7,7 @@ description: "Maintain human-facing project documentation. Use to correct, short
 
 - A code change needs a docs edit only if it invalidates a documented fact or creates a gap that would block a reader, cause a concrete mistake, or hide a consequential decision.
 - Apply that same test to every section, paragraph, and example you touch. Delete what fails it, including entire pages when they have no remaining purpose. Link to maintained commands, policies, and decisions where readers need them. Add a page only when essential information has no suitable home.
+- Use a small diagram in docs or status updates when it makes a flow, decision, or set of dependencies easier to follow. Prefer Mermaid where it renders.
 - Verify retained facts against the project. Update incoming links when removing a page. Check changed links and run changed commands when practical within scope.
 
 ## README
