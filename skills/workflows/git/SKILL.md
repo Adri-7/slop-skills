@@ -9,3 +9,5 @@ description: "Name Git branches, write atomic commits, and draft concise pull or
 - Write English commit subjects as `type(TICKET): message`, or `type: message` without a ticket.
 - Keep commits atomic when practical. Group changes that serve one purpose in the same commit.
 - By default, write the pull or merge request title in English and the description in French. Cover the change and its verification. Use Mermaid when a diagram clarifies the change.
+- Mark your pull request as ready if you are confident in your changes. Otherwise, mark it as a draft and request feedback.
+- If you are asked to merge a pull request, use the "rebase and merge feature" on GitHub. Only squash commits if asked or if the commits are badly structured.
