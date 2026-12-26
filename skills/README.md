@@ -10,6 +10,7 @@ Choose a skill by task. Each skill follows the target repository's guidance.
 | --- | --- |
 | [azaaroth-mode](workflows/azaaroth-mode/SKILL.md) | Choose a workflow and apply the project's rules. |
 | [orchestrate-agents](workflows/orchestrate-agents/SKILL.md) | Delegate independent work in Codex with a small agent budget. |
+| [chief-of-staff](workflows/chief-of-staff/SKILL.md) | Coordinate a long-running project across issues and agent missions. |
 | [setup-project](workflows/setup-project/SKILL.md) | Set up agent guidance and a validation baseline. |
 | [in-your-own-words](workflows/in-your-own-words/SKILL.md) | Restate the user's intent in plain language. |
 | [resume-work](workflows/resume-work/SKILL.md) | Reconstruct an unfinished task and continue from its checkpoint. |
