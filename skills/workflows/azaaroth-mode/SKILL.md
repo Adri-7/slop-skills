@@ -34,4 +34,6 @@ Choose the most specific playbook for the requested result. Combine playbooks fo
 
 After implementation, use `review-code` in independent mode for material changes to persisted data, concurrency, migrations, or public contracts, or when requested or required by the project. If `review-code` is unavailable, report the missing independent pass.
 
+For code changes, express intent through clear names, types, structure, and executable checks. Write code without explanatory comments by default. Keep only necessary legal headers, tool directives, public contracts, or verified non-obvious constraints imposed by something the project cannot change. Cite the source when it helps. Replace avoidable complexity with clearer code, not prose or suppressions. Remove redundant comments within the change; preserve useful exceptions and leave unrelated files alone.
+
 Load the selected skill if available. Otherwise, follow the repository's guidance directly. For statecharts, use the project's model checker when available and label a source-based diagram as such.
