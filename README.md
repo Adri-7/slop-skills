@@ -22,6 +22,8 @@ Add `-g` for a global installation and `--agent codex` to target Codex. Update i
 1. In Codex, use [`$setup-project`](skills/workflows/setup-project/SKILL.md) to adopt the framework in a repository. It builds on the project's existing instructions, commands, and checks and adds an `AGENTS.md` rule to use `azaaroth-mode` when available.
 2. Start an engineering task in the configured project, or invoke [`$azaaroth-mode`](skills/workflows/azaaroth-mode/SKILL.md) explicitly. It picks a workflow from the installed skills and reads the relevant project guidance. You can also invoke any skill directly from the [catalog](skills/README.md).
 
+For ongoing project coordination, explicitly invoke [`$chief-of-staff`](skills/workflows/chief-of-staff/SKILL.md) in a dedicated chat. It coordinates issues and separate agent missions, while `orchestrate-agents` handles delegation within a mission.
+
 ## Shared workflows and local rules
 
 - **slop-skills** provides reusable workflows for planning, development, review, and validation.
@@ -70,6 +72,8 @@ uv run --script scripts/validate_skills.py
 ## References
 
 Azaaroth mode draws on Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) and its [poteto-mode](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md) for routing tasks to focused workflows and requiring observable evidence.
+
+Chief of staff draws on Matt Pocock's [EA](https://github.com/mattpocock/skills/blob/main/skills/in-progress/ea/SKILL.md) for fresh-context delegation and durable handoffs, and pstack's [autopilot-stack](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/playbooks/autopilot-stack.md) for ownership, independent verification, and human-controlled merging. It uses each project's existing tracker and architecture documentation instead of introducing a separate wiki or orchestration system.
 
 ## License
 
