@@ -21,6 +21,7 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 | Add or maintain project verification rules, tools, or instructions | `project-verification` |
 | Validate a change or existing diff | `validate-work` |
 | Review a diff or PR | `review-code` |
+| Prove a UI or user journey change with PR screenshots | `playwright-acceptance` |
 | Prepare a branch, commit, or PR | `git` |
 | Validate Terraform changes or review a saved plan | `terraform-validation` |
 | Validate Ansible playbooks, roles, or host bootstrap | `ansible-validation` |
@@ -31,6 +32,8 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 | Audit, review, or update npm dependencies | `dependency-maintenance` |
 
 Choose the most specific playbook for the requested result. Combine playbooks for distinct deliverables and carry evidence forward. For review and correction, review first, then fix confirmed findings if the request authorizes it. Use `validate-work` when a separate validation pass is requested or checks need coordination across boundaries. For performance objectives, use it before editing to capture the baseline.
+
+When a change affects visible UI or a user journey and goes to a PR, apply `playwright-acceptance`.
 
 After implementation, use `review-code` in independent mode for material changes to persisted data, concurrency, migrations, or public contracts, or when requested or required by the project. If `review-code` is unavailable, report the missing independent pass.
 
