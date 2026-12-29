@@ -35,7 +35,7 @@ Choose the most specific playbook for the requested result. Combine playbooks fo
 
 When a change affects visible UI or a user journey and goes to a PR, apply `playwright-acceptance`.
 
-After implementation, use `review-code` in independent mode for material changes to persisted data, concurrency, migrations, or public contracts, or when requested or required by the project. If `review-code` is unavailable, report the missing independent pass.
+After implementation, use `review-code` in independent mode for material changes to persisted data, concurrency, migrations, public contracts, or cross-cutting architecture and verification guardrails, or when requested or required by the project. If `review-code` is unavailable, report the missing independent pass.
 
 For code changes, express intent through clear names, types, structure, and executable checks. Write code without explanatory comments by default. Keep only necessary legal headers, tool directives, public contracts, or verified non-obvious constraints imposed by something the project cannot change. Cite the source when it helps. Replace avoidable complexity with clearer code, not prose or suppressions. Remove redundant comments within the change; preserve useful exceptions and leave unrelated files alone.
 
