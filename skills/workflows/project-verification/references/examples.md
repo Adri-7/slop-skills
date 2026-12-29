@@ -33,9 +33,10 @@ After: the check explores every state reachable through the real transition func
 Two workers that each read "paid" and then refund pass the sequential check above. [Refund.tla](../assets/examples/Refund.tla) models the two steps. With [TLC](https://lamport.azurewebsites.net/tla/tools.html), `RefundRace.cfg` produces a double-refund counterexample and `Refund.cfg`, where check and write are one step, passes. Both set `CHECK_DEADLOCK FALSE` because the model is meant to stop once the order is refunded, and only the safety property is checked. Verify the JAR first:
 
 ```sh
-echo "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  tla2tools.jar" | sha256sum -c
-java -cp tla2tools.jar tlc2.TLC -config RefundRace.cfg Refund.tla
-java -cp tla2tools.jar tlc2.TLC -config Refund.cfg Refund.tla
+if echo "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  tla2tools.jar" | sha256sum -c; then
+  java -cp tla2tools.jar tlc2.TLC -config RefundRace.cfg Refund.tla
+  java -cp tla2tools.jar tlc2.TLC -config Refund.cfg Refund.tla
+fi
 ```
 
 The checksum is for TLC [1.7.4](https://github.com/tlaplus/tlaplus/releases/tag/v1.7.4). TLC is not a prerequisite of this skill.
