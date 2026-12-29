@@ -33,6 +33,8 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 
 Choose the most specific playbook for the requested result. Combine playbooks for distinct deliverables and carry evidence forward. For review and correction, review first, then fix confirmed findings if the request authorizes it. Use `validate-work` when a separate validation pass is requested or checks need coordination across boundaries. For performance objectives, use it before editing to capture the baseline.
 
+Batch independent reads and checks using code mode or the shell when available. Discover only required tools and reuse their schemas while valid. Filter results before returning them to the model: report concise summaries, failures and relevant excerpts; retrieve details on demand. Preserve permissions, required checks and reproducible evidence; do not hide failures.
+
 When a change affects visible UI or a user journey and goes to a PR, apply `playwright-acceptance`.
 
 After implementation, use `review-code` in independent mode for material changes to persisted data, concurrency, migrations, public contracts, or cross-cutting architecture and verification guardrails, or when requested or required by the project. If `review-code` is unavailable, report the missing independent pass.
