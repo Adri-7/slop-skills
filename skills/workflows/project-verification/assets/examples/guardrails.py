@@ -28,7 +28,12 @@ def split_violation(split):
     for total in range(501):
         for parts in range(1, 13):
             shares = split(total, parts)
-            if len(shares) != parts or sum(shares) != total or max(shares) - min(shares) > 1:
+            if (
+                len(shares) != parts
+                or any(type(share) is not int or share < 0 for share in shares)
+                or sum(shares) != total
+                or max(shares) - min(shares) > 1
+            ):
                 return total, parts, shares
     return None
 
@@ -99,6 +104,7 @@ class MoneyInvariant(unittest.TestCase):
             "drops the remainder": lambda t, p: [t // p] * p,
             "gives it all to one payer": lambda t, p: [t // p + t % p] + [t // p] * (p - 1),
             "rounds each share up": lambda t, p: [-(-t // p)] * p,
+            "splits a cent in half": lambda t, p: [t / 2] * 2 if p == 2 and t % 2 else split_cents(t, p),
         }
         for name, split in broken.items():
             with self.subTest(name):
