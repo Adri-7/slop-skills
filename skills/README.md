@@ -31,7 +31,7 @@ Choose a skill by task. Each skill follows the target repository's guidance.
 
 | Skill | Purpose |
 | --- | --- |
-| [project-verification](workflows/project-verification/SKILL.md) | Create and maintain local validation instructions, rules, and tools. |
+| [project-verification](workflows/project-verification/SKILL.md) | Turn repeatable rules into executable checks and maintain validation guidance and tools. |
 | [validate-work](workflows/validate-work/SKILL.md) | Plan or run checks and report evidence for a change. |
 | [playwright-acceptance](workflows/playwright-acceptance/SKILL.md) | Run a local UI acceptance pass and add screenshots to the PR without pushing to its branch. |
 | [improve-workflow](workflows/improve-workflow/SKILL.md) | Propose durable workflow improvements from recent project chats. |
