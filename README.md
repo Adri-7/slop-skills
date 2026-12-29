@@ -63,7 +63,7 @@ If Java and TLC are already installed, statechart also accepts the `JAVA` and `T
 
 ## Validate this repository
 
-GitHub Actions uses the [Agent Skills reference validator](https://agentskills.io/specification#validation) for frontmatter. It also checks skill names for duplicates and verifies the catalog, internal routes, and local Markdown links. Run the same check from the repository root with [uv](https://docs.astral.sh/uv/getting-started/installation/).
+GitHub Actions uses the [Agent Skills reference validator](https://agentskills.io/specification#validation) for frontmatter. It also checks skill names for duplicates and verifies the catalog, internal routes, and local Markdown links. It runs the [verification examples](skills/workflows/project-verification/references/examples.md) too, including their deliberately broken cases. Run the same check from the repository root with [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
 ```sh
 uv run --script scripts/validate_skills.py

@@ -19,3 +19,17 @@ jobs:
         with:
           cache-dependency-glob: scripts/validate_skills.py
       - run: uv run --script scripts/validate_skills.py
+      - name: Check guardrail examples
+        run: python3 skills/workflows/project-verification/assets/examples/guardrails.py
+      - name: Check TLA+ example
+        working-directory: skills/workflows/project-verification/assets/examples
+        run: |
+          jar="$RUNNER_TEMP/tla2tools.jar"
+          curl -fsSL -o "$jar" https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar
+          echo "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  $jar" | sha256sum -c
+          java -cp "$jar" tlc2.TLC -metadir "$RUNNER_TEMP/tlc-atomic" -config Refund.cfg Refund.tla
+          status=0
+          java -cp "$jar" tlc2.TLC -metadir "$RUNNER_TEMP/tlc-race" -config RefundRace.cfg Refund.tla > "$RUNNER_TEMP/race.log" || status=$?
+          cat "$RUNNER_TEMP/race.log"
+          test "$status" -eq 12
+          grep -q "Invariant RefundedAtMostOnce is violated" "$RUNNER_TEMP/race.log"
