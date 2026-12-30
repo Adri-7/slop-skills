@@ -9,7 +9,6 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 
 | Requested outcome | Playbook |
 | --- | --- |
-| Confirm what the user wants | `in-your-own-words` |
 | Resume unfinished work from a prior session or handoff | `resume-work` |
 | Explain existing behavior or investigate a symptom | `investigate` |
 | Check a TLA+ state model or visualize a counterexample | `statechart` (optional external skill) |
@@ -31,7 +30,7 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 | Maintain agent instructions, human-facing docs, task files, or decision records | `project-guidance`, `project-docs`, `project-todo`, or `project-adr` |
 | Audit, review, or update npm dependencies | `dependency-maintenance` |
 
-Choose the most specific playbook for the requested result. Combine playbooks for distinct deliverables and carry evidence forward. For review and correction, review first, then fix confirmed findings if the request authorizes it. Use `validate-work` when a separate validation pass is requested or checks need coordination across boundaries. For performance objectives, use it before editing to capture the baseline.
+Choose the most specific playbook for the requested result. Combine playbooks for distinct deliverables and carry evidence forward; do not load `minimal-change` for every fix or feature. For review and correction, review first, then fix confirmed findings if the request authorizes it. Follow user and project requirements to use `validate-work`; otherwise use it for a separate validation pass or checks needing coordination across boundaries. Reuse valid evidence. For performance objectives, use it before editing to capture the baseline.
 
 Batch independent reads and checks using code mode or the shell when available. Discover only required tools and reuse their schemas while valid. Filter results before returning them to the model: report concise summaries, failures and relevant excerpts; retrieve details on demand. Preserve permissions, required checks and reproducible evidence; do not hide failures.
 
