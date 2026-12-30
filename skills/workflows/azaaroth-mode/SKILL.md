@@ -9,13 +9,13 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 
 | Requested outcome | Playbook |
 | --- | --- |
-| Confirm what the user wants | `in-your-own-words` |
+| Restate the user's intent when explicitly requested | `in-your-own-words` |
 | Resume unfinished work from a prior session or handoff | `resume-work` |
 | Explain existing behavior or investigate a symptom | `investigate` |
 | Check a TLA+ state model or visualize a counterexample | `statechart` (optional external skill) |
 | Restore expected behavior | `fix-bug` |
 | Add a capability or intentionally change behavior | `implement-feature` |
-| Refactor while preserving behavior | `minimal-change` |
+| Simplify or refactor while preserving behavior; reduce avoidable complexity in a fix or feature | `minimal-change` |
 | Choose an architecture or address a concrete design problem | `architecture-improvement` |
 | Adopt the framework in a repository | `setup-project` |
 | Add or maintain project verification rules, tools, or instructions | `project-verification` |

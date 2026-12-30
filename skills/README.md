@@ -22,7 +22,7 @@ Choose a skill by task. Each skill follows the target repository's guidance.
 | [investigate](workflows/investigate/SKILL.md) | Explain or diagnose existing behavior in read-only work. |
 | [fix-bug](workflows/fix-bug/SKILL.md) | Diagnose and verify a behavior correction. |
 | [implement-feature](workflows/implement-feature/SKILL.md) | Implement and verify an intentional behavior change. |
-| [minimal-change](workflows/minimal-change/SKILL.md) | Implement complete coding changes with minimal complexity. |
+| [minimal-change](workflows/minimal-change/SKILL.md) | Simplify code or refactor without changing behavior; reduce avoidable complexity in fixes and features. |
 | [architecture-improvement](workflows/architecture-improvement/SKILL.md) | Choose useful designs and improve architecture incrementally. |
 | [review-code](workflows/review-code/SKILL.md) | Find concrete defects in a code change. Supports independent review. |
 | [git](workflows/git/SKILL.md) | Name branches, write atomic commits, draft pull or merge requests, and clean obsolete local branches. |
