@@ -1,6 +1,6 @@
 ---
 name: minimal-change
-description: "Simplify an implementation or make a behavior-preserving refactor. Also use for coding work when a proposed fix or feature adds avoidable complexity."
+description: "Simplify an implementation or make a behavior-preserving refactor while preserving its contracts."
 ---
 
 # Minimal change
