@@ -22,7 +22,7 @@ Choose a skill by task. Each skill follows the target repository's guidance.
 | [investigate](workflows/investigate/SKILL.md) | Explain or diagnose existing behavior in read-only work. |
 | [fix-bug](workflows/fix-bug/SKILL.md) | Diagnose and verify a behavior correction. |
 | [implement-feature](workflows/implement-feature/SKILL.md) | Implement and verify an intentional behavior change. |
-| [minimal-change](workflows/minimal-change/SKILL.md) | Implement complete coding changes with minimal complexity. |
+| [minimal-change](workflows/minimal-change/SKILL.md) | Simplify or refactor while preserving behavior. |
 | [architecture-improvement](workflows/architecture-improvement/SKILL.md) | Choose useful designs and improve architecture incrementally. |
 | [review-code](workflows/review-code/SKILL.md) | Find concrete defects in a code change. Supports independent review. |
 | [git](workflows/git/SKILL.md) | Name branches, write atomic commits, draft pull or merge requests, and clean obsolete local branches. |
@@ -34,7 +34,7 @@ Choose a skill by task. Each skill follows the target repository's guidance.
 | [project-verification](workflows/project-verification/SKILL.md) | Turn repeatable rules into executable checks and maintain validation guidance and tools. |
 | [validate-work](workflows/validate-work/SKILL.md) | Plan or run checks and report evidence for a change. |
 | [playwright-acceptance](workflows/playwright-acceptance/SKILL.md) | Run a local UI acceptance pass and add screenshots to the PR without pushing to its branch. |
-| [improve-workflow](workflows/improve-workflow/SKILL.md) | Propose durable workflow improvements from recent project chats. |
+| [improve-workflow](workflows/improve-workflow/SKILL.md) | Improve or prune guidance and checks based on observed friction. |
 
 ### Project maintenance
 
