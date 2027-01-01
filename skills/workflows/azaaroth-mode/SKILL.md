@@ -32,7 +32,9 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 
 Choose the most specific playbook for the requested result. Combine playbooks for distinct deliverables and carry evidence forward. Follow user and project requirements to use `minimal-change`; otherwise select it for behavior-preserving refactoring, not every fix or feature. For review and correction, review first, then fix confirmed findings if the request authorizes it. Follow user and project requirements to use `validate-work`; otherwise use it for a separate validation pass or checks needing coordination across boundaries. Reuse valid evidence. For performance objectives, use it before editing to capture the baseline.
 
-Batch independent reads and checks using code mode or the shell when available. Discover only required tools and reuse their schemas while valid. Filter results before returning them to the model: report concise summaries, failures and relevant excerpts; retrieve details on demand. Preserve permissions, required checks and reproducible evidence; do not hide failures.
+Execute routine tasks directly. Batch independent reads and checks. Discover only required tools and reuse their schemas while valid. Filter results before returning them to the model, keeping concise summaries, failures and relevant excerpts. Preserve permissions, required checks and reproducible evidence.
+
+Prefer native completion notifications or bounded blocking waits. Match the tool call's wait budget to the command wait when they are separate. After a yield, use the existing handle and wait for completion or a decision point such as required input, a deadline or cancellation. In Codex, read [command waits](references/codex-command-waits.md) when a command or Code Mode cell yields repeatedly.
 
 When a change affects visible UI or a user journey and goes to a PR, apply `playwright-acceptance`.
 
