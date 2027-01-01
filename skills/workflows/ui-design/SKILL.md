@@ -1,4 +1,9 @@
-# Design a screen before coding it
+---
+name: ui-design
+description: "Design a new or substantially changed screen before coding it, or record a product's visual contract at setup or redesign. Applies whether the change is a feature, fix or refactor. Rendered results are checked with playwright-acceptance."
+---
+
+# UI design
 
 ## Visual contract
 
@@ -17,7 +22,7 @@ Link to the design system instead of restating it. Borrow ideas from other produ
 
 State the user's main question or action, the information in order of importance, its grouping, and the states to handle: empty, loading, error, partial data, long labels, narrow and wide.
 
-- Each fact appears once. Cut headings, sentences, badges and counters that repeat what the title, value or control already says.
+- Within a view, cut headings, sentences, badges, counters and totals that only repeat what is already visible there. Keep a repetition the task needs.
 - Give the space to the data or the action. Group with a card only when the content is a real unit.
 - Keep what the user needs to trust a value: uncertainty, source, freshness, errors, accessible names.
 

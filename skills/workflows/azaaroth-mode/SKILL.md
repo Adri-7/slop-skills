@@ -14,6 +14,7 @@ Read the applicable project instructions. For a substantial or ambiguous task, s
 | Check a TLA+ state model or visualize a counterexample | `statechart` (optional external skill) |
 | Restore expected behavior | `fix-bug` |
 | Add a capability or intentionally change behavior | `implement-feature` |
+| Design a screen, redesign, or record a product's visual contract | `ui-design` |
 | Refactor while preserving behavior | `minimal-change` |
 | Choose an architecture or address a concrete design problem | `architecture-improvement` |
 | Adopt the framework in a repository | `setup-project` |
@@ -35,6 +36,8 @@ Choose the most specific playbook for the requested result. Combine playbooks fo
 Execute routine tasks directly. Batch independent reads and checks. Discover only required tools and reuse their schemas while valid. Filter results before returning them to the model, keeping concise summaries, failures and relevant excerpts. Preserve permissions, required checks and reproducible evidence.
 
 Prefer native completion notifications or bounded blocking waits. Match the tool call's wait budget to the command wait when they are separate. After a yield, use the existing handle and wait for completion or a decision point such as required input, a deadline or cancellation. In Codex, read [command waits](references/codex-command-waits.md) when a command or Code Mode cell yields repeatedly.
+
+Before coding a new or substantially changed screen, apply `ui-design`, whichever playbook makes the change.
 
 When a change affects visible UI or a user journey and goes to a PR, apply `playwright-acceptance`.
 
