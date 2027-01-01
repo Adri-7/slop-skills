@@ -10,7 +10,7 @@ A PR that changes what a user sees or does is not ready until this pass succeeds
 1. List the affected journeys and the states that prove the change (result, plus relevant empty, error, or narrow-viewport states). Keep only the captures a reviewer needs.
 2. Start the app locally with the project's documented commands, on fictitious data. Never use production, real accounts, or real personal data: captures of a public repository are public.
 3. Drive each journey through the UI with Playwright, reusing the project's suite, fixtures, and config. Assert the expected outcome before each capture; a screenshot alone proves nothing. Keep one-off scripts and captures outside the commit unless the project keeps such tests.
-4. Open every capture and check it shows the intended state. After a later UI change, rerun and replace the affected captures.
+4. Open every capture and check it shows the intended state. After a later UI change, rerun and replace the affected captures. For a new or substantially changed screen, run the [independent visual review](references/visual-review.md) before publishing.
 5. Publish them from inside the target repository with the script bundled in this skill:
 
    ```sh
